@@ -1,0 +1,18 @@
+Google Backend Internship
+
+Minimum CGPA: 7.5
+
+Allowed Branches:
+CSE
+IT
+
+Skills:
+Node.js
+MongoDB
+DSA
+
+Selection Process:
+OA
+Technical Interview 1
+Technical Interview 2
+HR Interview
